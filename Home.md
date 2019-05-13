@@ -16,3 +16,8 @@
 Компьютер(электронная вычислительная машина), предназначенный для эксплуатации одним пользователем, то есть для личного использования.
 
 # Требования к проектируемой системе
+* [System feature "structure"](https://github.com/pi17v-groupdynamics/Snakes/wiki/SRS#31-system-feature-structure)
+* [System feature "Interface"](https://github.com/pi17v-groupdynamics/Snakes/wiki/SRS#32-system-feature-interface)
+
+# Макет интерфейса
+![](https://github.com/pi17v-groupdynamics/Snakes/blob/master/Main_form.png)
